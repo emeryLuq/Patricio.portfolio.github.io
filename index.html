@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patricio Luquengo - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <div class="nav-logo">PL</div>
+        <ul class="nav-links">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">Profil</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#experience">Expériences</a></li>
+            <li><a href="#education">Formations</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle">&#9776;</button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-content">
+            <span class="hero-tag">BUT Informatique · Nantes</span>
+            <h1 class="hero-name">Patricio<br>Luquengo</h1>
+            <p class="hero-sub">Développeur en formation — Python, C &amp; Golang</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn-primary">Me contacter</a>
+                <a href="#about" class="btn-ghost">Découvrir</a>
+            </div>
+            <a href="CV_Patricio_Luquengo.pdf" download class="btn-cv">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Télécharger mon CV
+            </a>
+            <div class="hero-socials">
+                <a href="mailto:emeryluquengo@gmail.com" aria-label="Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-inner">
+            <span class="section-label">01 — Profil</span>
+            <h2 class="section-title">Qui suis-je ?</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Étudiant en <strong>BUT Informatique</strong> à l'IUT de Nantes, motivé et curieux. Je développe mes compétences en programmation avec une approche orientée résolution de problèmes.</p>
+                    <p>Sérieux, organisé, et à l'aise en travail d'équipe, je recherche constamment de nouvelles opportunités pour progresser et apporter de la valeur.</p>
+                </div>
+                <div class="about-badges">
+                    <div class="badge">🎯 Orienté résultat</div>
+                    <div class="badge">🤝 Esprit d'équipe</div>
+                    <div class="badge">📚 Apprentissage continu</div>
+                    <div class="badge">🕐 Ponctuel &amp; organisé</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="section-inner">
+            <span class="section-label">02 — Compétences</span>
+            <h2 class="section-title">Stack technique</h2>
+
+            <div class="skills-group">
+                <h3 class="skills-group-title">Langages</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">🐍</div>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">⚙️</div>
+                        <span>C</span>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🔵</div>
+                        <span>Golang</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-group">
+                <h3 class="skills-group-title">Outils &amp; Autres</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">📊</div>
+                        <span>Suite Office</span>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">🧩</div>
+                        <span>Conception</span>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">⚡</div>
+                        <span>Adaptabilité</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+        <div class="section-inner">
+            <span class="section-label">03 — Expériences</span>
+            <h2 class="section-title">Parcours professionnel</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2025</span>
+                        <h3>Recouvrement amiable</h3>
+                        <p class="timeline-company">BNP Paribas</p>
+                        <p>Gestion administrative, contact client et suivi sur Excel. Développement des compétences en communication et travail d'équipe.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2022</span>
+                        <h3>Stage d'observation</h3>
+                        <p class="timeline-company">Mouss Hair</p>
+                        <p>Découverte du fonctionnement d'une entreprise et de la relation clientèle.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <div class="section-inner">
+            <span class="section-label">04 — Formations</span>
+            <h2 class="section-title">Parcours académique</h2>
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <span class="edu-year">2025 – 2028</span>
+                    <h3>BUT Informatique</h3>
+                    <p>IUT de Nantes</p>
+                </div>
+                <div class="edu-card">
+                    <span class="edu-year">2022 – 2025</span>
+                    <h3>BAC STI2D</h3>
+                    <p>Saint-Félix La Salle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="section-inner contact-inner">
+            <span class="section-label">05 — Contact</span>
+            <h2 class="section-title">Prenons contact</h2>
+            <p class="contact-desc">Disponible pour des stages, alternances ou collaborations.</p>
+            <div class="contact-links">
+                <a href="mailto:emeryluquengo@gmail.com" class="contact-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+                    emeryluquengo@gmail.com
+                </a>
+                <a href="tel:0656754884" class="contact-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3-8.59A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    06 56 75 48 84
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Patricio Luquengo — Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
